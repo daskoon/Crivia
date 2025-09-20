@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crelly the Cow VTuber Trivia Challenge! 🐮🎱</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Welcome Screen -->
+        <div id="welcome-screen" class="screen active">
+            <div class="container">
+                <div class="welcome-content">
+                    <div class="cow-character">🐮</div>
+                    <h1 class="game-title">Crelly the Cow VTuber<br>Trivia Challenge! 🎱</h1>
+                    <p class="game-subtitle">Test your knowledge about the chaotic but lovable cow VTuber!</p>
+                    <div class="game-description">
+                        <p>Think you know everything about Crelly? From floor mayo memes to backtuber controversies, this trivia will test your cow culture knowledge!</p>
+                        <ul class="features-list">
+                            <li>🎯 Multiple difficulty levels</li>
+                            <li>📚 Various categories</li>
+                            <li>🏆 Performance ratings</li>
+                            <li>💫 Fun animations & effects</li>
+                        </ul>
+                    </div>
+                    <button id="start-game-btn" class="btn btn--primary btn--lg">
+                        Start Game 🚀
+                    </button>
+                </div>
+            </div>
+            <div class="floating-clouds">
+                <div class="cloud cloud-1">☁️</div>
+                <div class="cloud cloud-2">☁️</div>
+                <div class="cloud cloud-3">☁️</div>
+            </div>
+        </div>
+
+        <!-- Game Settings Screen -->
+        <div id="settings-screen" class="screen">
+            <div class="container">
+                <div class="settings-content">
+                    <h2>Game Settings 🎮</h2>
+                    <div class="settings-grid">
+                        <div class="setting-group">
+                            <label class="form-label">Choose Difficulty:</label>
+                            <div class="difficulty-options">
+                                <button class="difficulty-btn active" data-difficulty="easy">
+                                    <span class="difficulty-dot easy"></span>
+                                    Easy
+                                </button>
+                                <button class="difficulty-btn" data-difficulty="medium">
+                                    <span class="difficulty-dot medium"></span>
+                                    Medium
+                                </button>
+                                <button class="difficulty-btn" data-difficulty="hard">
+                                    <span class="difficulty-dot hard"></span>
+                                    Hard
+                                </button>
+                                <button class="difficulty-btn active" data-difficulty="all">
+                                    <span class="difficulty-dot mixed"></span>
+                                    All Levels
+                                </button>
+                            </div>
+                        </div>
+                        
+                        <div class="setting-group">
+                            <label class="form-label">Choose Category:</label>
+                            <select id="category-select" class="form-control">
+                                <option value="all">All Categories 🌟</option>
+                            </select>
+                        </div>
+                        
+                        <div class="setting-group">
+                            <label class="form-label">Number of Questions:</label>
+                            <div class="question-count-options">
+                                <button class="count-btn" data-count="5">5</button>
+                                <button class="count-btn active" data-count="10">10</button>
+                                <button class="count-btn" data-count="15">15</button>
+                                <button class="count-btn" data-count="20">20</button>
+                                <button class="count-btn" data-count="all">All</button>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="settings-actions">
+                        <button id="back-to-welcome-btn" class="btn btn--outline">← Back</button>
+                        <button id="begin-trivia-btn" class="btn btn--primary btn--lg">
+                            Begin Trivia! 🐄
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Question Screen -->
+        <div id="question-screen" class="screen">
+            <div class="container">
+                <div class="question-header">
+                    <div class="question-info">
+                        <span id="question-counter" class="question-counter">Question 1 of 10</span>
+                        <div class="question-meta">
+                            <span id="difficulty-indicator" class="difficulty-indicator">
+                                <span class="difficulty-dot easy"></span> Easy
+                            </span>
+                            <span id="category-badge" class="category-badge">Basic Info</span>
+                        </div>
+                    </div>
+                    <div class="game-stats">
+                        <span id="current-score" class="current-score">Score: 0</span>
+                        <div id="progress-bar" class="progress-bar">
+                            <div id="progress-fill" class="progress-fill"></div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="question-content">
+                    <div class="speech-bubble">
+                        <div class="cow-avatar">🐮</div>
+                        <div id="question-text" class="question-text">
+                            Loading question...
+                        </div>
+                    </div>
+                    
+                    <div id="answer-options" class="answer-options">
+                        <button class="answer-btn" data-option="0">
+                            <span class="option-letter">A</span>
+                            <span class="option-text">Option A</span>
+                        </button>
+                        <button class="answer-btn" data-option="1">
+                            <span class="option-letter">B</span>
+                            <span class="option-text">Option B</span>
+                        </button>
+                        <button class="answer-btn" data-option="2">
+                            <span class="option-letter">C</span>
+                            <span class="option-text">Option C</span>
+                        </button>
+                        <button class="answer-btn" data-option="3">
+                            <span class="option-letter">D</span>
+                            <span class="option-text">Option D</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Answer Feedback Screen -->
+        <div id="feedback-screen" class="screen">
+            <div class="container">
+                <div class="feedback-content">
+                    <div id="feedback-icon" class="feedback-icon">✅</div>
+                    <h2 id="feedback-title" class="feedback-title">Correct!</h2>
+                    <div id="feedback-explanation" class="feedback-explanation">
+                        Great job! You got it right.
+                    </div>
+                    <div id="score-update" class="score-update">
+                        <span class="score-change">+1</span>
+                        <span class="total-score">Score: 1/1</span>
+                    </div>
+                    <button id="next-question-btn" class="btn btn--primary btn--lg">
+                        Next Question →
+                    </button>
+                </div>
+                <div class="celebration-particles">
+                    <div class="particle">⭐</div>
+                    <div class="particle">✨</div>
+                    <div class="particle">💫</div>
+                    <div class="particle">🌟</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Results Screen -->
+        <div id="results-screen" class="screen">
+            <div class="container">
+                <div class="results-content">
+                    <h2>Final Results! 🏆</h2>
+                    
+                    <div class="score-circle">
+                        <svg class="progress-ring" width="120" height="120">
+                            <circle class="progress-ring-bg" cx="60" cy="60" r="50"></circle>
+                            <circle id="progress-ring-fill" class="progress-ring-fill" cx="60" cy="60" r="50"></circle>
+                        </svg>
+                        <div class="score-text">
+                            <div id="final-percentage" class="percentage">0%</div>
+                            <div id="final-score" class="score">0/10</div>
+                        </div>
+                    </div>
+                    
+                    <div id="performance-rating" class="performance-rating">
+                        <div class="rating-icon">🏆</div>
+                        <div class="rating-text">Crelly Expert!</div>
+                        <div class="rating-description">You know the cow inside and out!</div>
+                    </div>
+                    
+                    <div id="category-breakdown" class="category-breakdown">
+                        <h3>Category Breakdown</h3>
+                        <div id="category-stats" class="category-stats">
+                            <!-- Category stats will be populated by JS -->
+                        </div>
+                    </div>
+                    
+                    <div class="results-actions">
+                        <button id="play-again-btn" class="btn btn--primary btn--lg">
+                            Play Again 🔄
+                        </button>
+                        <button id="share-results-btn" class="btn btn--outline">
+                            Share Results 📤
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

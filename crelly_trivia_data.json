@@ -1,0 +1,282 @@
+{
+  "questions": [
+    {
+      "category": "Basic Info",
+      "question": "When is Crelly's birthday?",
+      "options": [
+        "March 22",
+        "April 21",
+        "May 15",
+        "June 10"
+      ],
+      "correct": 1,
+      "explanation": "Crelly's birthday is April 21, making her a Taurus zodiac sign.",
+      "difficulty": "easy"
+    },
+    {
+      "category": "Basic Info",
+      "question": "What is Crelly's height?",
+      "options": [
+        "160cm",
+        "164cm",
+        "168cm",
+        "170cm"
+      ],
+      "correct": 1,
+      "explanation": "Crelly is 164cm tall (5'5\").",
+      "difficulty": "medium"
+    },
+    {
+      "category": "Basic Info",
+      "question": "When did Crelly debut as a VTuber?",
+      "options": [
+        "March 22, 2021",
+        "March 22, 2022",
+        "April 21, 2022",
+        "May 1, 2022"
+      ],
+      "correct": 1,
+      "explanation": "Crelly debuted on March 22, 2022.",
+      "difficulty": "medium"
+    },
+    {
+      "category": "Appearance",
+      "question": "What are Crelly's oshi marks?",
+      "options": [
+        "\ud83d\udc04\ud83c\udfae",
+        "\ud83c\udfb1\ud83d\udc2e",
+        "\ud83d\udd2e\ud83d\udc04",
+        "\ud83c\udfaf\ud83d\udc2e"
+      ],
+      "correct": 1,
+      "explanation": "Crelly's oshi marks are \ud83c\udfb1\ud83d\udc2e (8-ball and cow).",
+      "difficulty": "medium"
+    },
+    {
+      "category": "Community",
+      "question": "What hashtag is used for Crelly fan art?",
+      "options": [
+        "#crellyfanart",
+        "#crellart",
+        "#cowart",
+        "#crellyart"
+      ],
+      "correct": 1,
+      "explanation": "The official fan art hashtag is #crellart.",
+      "difficulty": "easy"
+    },
+    {
+      "category": "Memes",
+      "question": "What infamous item has been on Crelly's floor for months?",
+      "options": [
+        "A pizza box",
+        "A mayonnaise jar",
+        "A milk carton",
+        "A cheese wheel"
+      ],
+      "correct": 1,
+      "explanation": "The 'floor mayo' became a legendary meme - an unopened mayonnaise jar that sat on her floor for months.",
+      "difficulty": "easy"
+    },
+    {
+      "category": "Memes",
+      "question": "What controversial meme group was Crelly associated with?",
+      "options": [
+        "Foottubers",
+        "Backtubers",
+        "Necktubers",
+        "Armtubers"
+      ],
+      "correct": 1,
+      "explanation": "Crelly became associated with the 'Backtuber' meme involving reactions to Vedal content.",
+      "difficulty": "easy"
+    },
+    {
+      "category": "Memes",
+      "question": "What unusual fetish joke is Crelly known for?",
+      "options": [
+        "Feet fetish",
+        "Hand fetish",
+        "Spitting fetish",
+        "Voice fetish"
+      ],
+      "correct": 2,
+      "explanation": "Crelly once confessed she finds it attractive when people spit while walking, creating the 'spit tuber' meme.",
+      "difficulty": "hard"
+    },
+    {
+      "category": "Streaming",
+      "question": "What type of games does Crelly primarily play?",
+      "options": [
+        "Racing games",
+        "Horror games",
+        "Puzzle games",
+        "Sports games"
+      ],
+      "correct": 1,
+      "explanation": "Crelly is known for playing horror games and has an affinity for all things horror.",
+      "difficulty": "easy"
+    },
+    {
+      "category": "Community",
+      "question": "What cult-like meme did Crelly create when left alone with Filian's chat?",
+      "options": [
+        "Cheese cult",
+        "Milk cult",
+        "Mold cult",
+        "Mayo cult"
+      ],
+      "correct": 2,
+      "explanation": "Crelly created the 'mold cult' when Filian left her alone with chat, telling everyone to become mold monsters.",
+      "difficulty": "medium"
+    },
+    {
+      "category": "Technical",
+      "question": "What is the name of Crelly's mod whose voice is used as her default TTS?",
+      "options": [
+        "Baggy",
+        "Valky",
+        "Staz",
+        "Koko"
+      ],
+      "correct": 1,
+      "explanation": "Valky is one of Crelly's mods and his voice is her default TTS voice.",
+      "difficulty": "hard"
+    },
+    {
+      "category": "Collaborations",
+      "question": "Which VTuber dared Crelly to send the floor mayo image to Vedal?",
+      "options": [
+        "Filian",
+        "Aquwa",
+        "Camila",
+        "Cotton"
+      ],
+      "correct": 1,
+      "explanation": "Aquwa dared Crelly to DM Vedal just the floor mayonnaise image with no caption during a truth or dare game.",
+      "difficulty": "medium"
+    },
+    {
+      "category": "Emotes",
+      "question": "Which of these is a real Crelly subscriber emote?",
+      "options": [
+        "creHappy",
+        "creAngy",
+        "creMoo",
+        "creStream"
+      ],
+      "correct": 1,
+      "explanation": "creAngy is one of Crelly's many subscriber emotes, along with creHampter, creSmol, and many others.",
+      "difficulty": "hard"
+    },
+    {
+      "category": "Platform Stats",
+      "question": "Approximately how many Twitch followers does Crelly have?",
+      "options": [
+        "25K",
+        "52K",
+        "75K",
+        "100K"
+      ],
+      "correct": 1,
+      "explanation": "Crelly has over 52K followers on Twitch and is a Twitch Partner.",
+      "difficulty": "medium"
+    },
+    {
+      "category": "Personality",
+      "question": "How does Crelly describe herself?",
+      "options": [
+        "Sweet but salty",
+        "Chaotic but caring",
+        "Cringe, but free",
+        "Loud but lovable"
+      ],
+      "correct": 2,
+      "explanation": "Crelly's bio describes her as 'Chaotic cow. Cringe, but free.'",
+      "difficulty": "easy"
+    },
+    {
+      "category": "Memes",
+      "question": "What did Crelly do with the dragon-shaped adult item someone bought her?",
+      "options": [
+        "Threw it away",
+        "Used it as a fridge handle at her mom's house",
+        "Gave it to a friend",
+        "Put it in storage"
+      ],
+      "correct": 1,
+      "explanation": "Crelly took the dragon-shaped item to her mom's house and they use it as a handle to open the fridge.",
+      "difficulty": "hard"
+    },
+    {
+      "category": "Streaming",
+      "question": "What happens when Crelly's cat Maisie gets bored during streams?",
+      "options": [
+        "She meows loudly",
+        "She pushes the floor mayo around",
+        "She jumps on the desk",
+        "She hides under the bed"
+      ],
+      "correct": 1,
+      "explanation": "When Maisie gets bored, she pushes the floor mayo jar around the room, and Crelly has to put it back in its spot.",
+      "difficulty": "hard"
+    },
+    {
+      "category": "Community",
+      "question": "What does Crelly call her community members?",
+      "options": [
+        "Cows",
+        "Calves",
+        "Moo crew",
+        "Various nicknames"
+      ],
+      "correct": 3,
+      "explanation": "Crelly uses various nicknames and doesn't have one specific community name, but interacts very personally with her chat.",
+      "difficulty": "medium"
+    },
+    {
+      "category": "Collaborations",
+      "question": "Which VTuber raided Crelly and gave her one of the best retention rates?",
+      "options": [
+        "Vedal",
+        "Filian",
+        "Neuro-sama",
+        "Camila"
+      ],
+      "correct": 0,
+      "explanation": "Vedal raided Crelly and she had incredible viewer retention, maintaining over 900 viewers and finishing with around 600.",
+      "difficulty": "medium"
+    },
+    {
+      "category": "Zodiac",
+      "question": "What zodiac sign is Crelly?",
+      "options": [
+        "Gemini",
+        "Aries",
+        "Taurus",
+        "Cancer"
+      ],
+      "correct": 2,
+      "explanation": "Born on April 21, Crelly is a Taurus.",
+      "difficulty": "easy"
+    }
+  ],
+  "categories": [
+    "Basic Info",
+    "Appearance",
+    "Community",
+    "Memes",
+    "Streaming",
+    "Technical",
+    "Collaborations",
+    "Emotes",
+    "Platform Stats",
+    "Personality",
+    "Zodiac"
+  ],
+  "difficulty_colors": {
+    "easy": "#4CAF50",
+    "medium": "#FF9800",
+    "hard": "#F44336"
+  }
+}
