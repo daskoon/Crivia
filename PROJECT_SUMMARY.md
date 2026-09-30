@@ -1,22 +1,20 @@
-# Project Summary: Crivia (Crelly Trivia)
+# Project Summary: Crivia (Crelly Trivia Web Edition)
 
 ## 1. Overview & Concept
-`Crivia` is an interactive web-based trivia quiz game featuring custom trivia categories and dynamic question rendering.
+Lightweight, retro arcade web trivia quiz game powered by custom JSON question banks.
 
-- **Primary Tech Stack:** Web (HTML5, CSS3, Vanilla JavaScript)
-- **Data Source:** `crelly_trivia_data.json`
-- **Repository:** [daskoon/Crivia](https://github.com/daskoon/Crivia)
+- **Primary Tech Stack:** Web (HTML5, CSS3, Vanilla JS)
+- **Project Rating:** 8.0/10
+- **Estimated Completion:** 80%
+- **Repository:** [Crivia](https://github.com/daskoon/Crivia)
 
 ## 2. Current State
-- **Status:** Functional Web Prototype
-- **Key Files:**
-  - `index.html`: Core game interface and viewport layout
-  - `app.js`: Question traversal, timer logic, score tallying, and answer evaluation
-  - `style.css`: Clean retro arcade theme and responsive card styling
-  - `crelly_trivia_data.json`: Question bank with choices and answer keys
+Playable, standalone web game featuring responsive question cards, countdown timers, and score tracking.
 
 ## 3. Where To Go (Roadmap & Next Steps)
-- [ ] Add sound effects for correct/incorrect answers and timer countdown
-- [ ] Implement difficulty tiers and customizable round lengths
-- [ ] Connect localStorage for persistent high scores and leaderboard tracking
-- [ ] Export as mobile-friendly PWA (Progressive Web App)
+- [ ] Add audio feedback effects on correct/incorrect picks
+- [ ] Add streak multipliers and category selection carousel
+- [ ] Deploy live to GitHub Pages
+
+---
+*Documented and cataloged for @daskoon on 2026-09-29.*
